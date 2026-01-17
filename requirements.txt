@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+redis-om
+PyJWT
+SQLAlchemy
+alembic
+python-dotenv
+dataclasses
